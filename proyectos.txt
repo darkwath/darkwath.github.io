@@ -2,6 +2,7 @@
 # titulo, estado, imagen y texto van una vez. Los demas se pueden repetir:
 #   boton: lo que pone | direccion o archivo | lo que pone en ingles
 #   diario: fecha | lo que ha pasado | lo mismo en ingles          (el mas nuevo, arriba)
+#   parrafo: texto largo | en ingles          (para apartados sin imagen)
 #   credito: de quien es | enlace | en ingles
 # El ingles es opcional: "titulo en", "estado en", "texto en". Si falta, sale en espanol.
 # Las lineas que empiezan por # no salen.
@@ -39,6 +40,7 @@ texto: El cátaro Jean Raymond huye de los cruzados y se refugia en una abadía 
 texto en: Jean Raymond, a Cathar on the run from the crusaders, hides in a cursed abbey. The whole game, with its 24 rooms and bosses, on a 64 KB Atari. The ATR disks are for a PAL Atari or an emulator.
 boton: Disco en español | descargas/abbaye.atr | Disk in Spanish
 boton: Disco en inglés | descargas/abbaye-en.atr | Disk in English
+boton: Vídeo | https://youtu.be/nEnmP7v_z2g | Video
 boton: Código fuente | descargas/abbaye-atari-fuentes.zip | Source code
 credito: Juego original de Locomalito y música del juego de Gryzor87, con licencia CC BY 4.0 | https://locomalito.com/games/abbaye-des-morts | Original game by Locomalito and in-game music by Gryzor87, licensed under CC BY 4.0
 credito: Gráficos (CC BY 3.0) y código de referencia (GPL 3) de la versión de Nevat | https://github.com/nevat/abbayedesmorts-gpl | Graphics (CC BY 3.0) and reference code (GPL 3) from the version by Nevat
@@ -47,6 +49,26 @@ credito: Adaptado al Atari por ender: gráficos, colores, música y física. El 
 credito: Licencia CC BY 4.0 | https://creativecommons.org/licenses/by/4.0/deed.es | CC BY 4.0 licence
 credito: Licencia CC BY 3.0 | https://creativecommons.org/licenses/by/3.0/deed.es | CC BY 3.0 licence
 ---
+titulo: Abu Simbel Profanation en un Atari 800XL
+titulo en: Abu Simbel Profanation on an Atari 800XL
+estado: Versión de un juego de Dinamic, solo en vídeo
+estado en: A port of a game by Dinamic, video only
+imagen: imagenes/profanation-atari.png
+texto: Uno de los clásicos del software español, de 1985, que nunca salió para Atari. Con sus 45 salas, en 64 KB y sin ampliaciones.
+texto en: A classic of Spanish software from 1985 that never came out for the Atari. All 45 rooms, in 64 KB with no memory expansion.
+boton: Ver el vídeo | https://youtu.be/ZZeSGZMZROo | Watch the video
+credito: Juego original de Dinamic (1985). Versión no oficial, sin relación con los titulares de los derechos | | Original game by Dinamic (1985). Unofficial version, not related to the rights holders
+---
+titulo: Kung-Fu Master en un Atari 800XL
+titulo en: Kung-Fu Master on an Atari 800XL
+estado: Versión de un juego de Irem, solo en vídeo
+estado en: A port of a game by Irem, video only
+imagen: imagenes/kung-fu-master-atari.png
+texto: La recreativa de patadas y puñetazos, planta a planta y con un jefe al final de cada una, en un Atari de 64 KB sin ampliaciones.
+texto en: The arcade game of kicks and punches, floor by floor with a boss at the end of each one, on a 64 KB Atari with no memory expansion.
+boton: Ver el vídeo | https://youtu.be/BiazyEeqloY | Watch the video
+credito: Juego original de Irem (1984). Versión no oficial, sin relación con los titulares de los derechos | | Original game by Irem (1984). Unofficial version, not related to the rights holders
+---
 titulo: Beyond the Temple of Sorrow
 estado: Fantasía oscura, en preparación
 estado en: Dark fantasy, in the works
@@ -54,3 +76,10 @@ imagen: imagenes/fantasia.png
 texto: Un caballero, un templo maldito y todo lo que se levanta de las tumbas al caer la noche. Acción y saltos como en las recreativas de los 80.
 texto en: A knight, a cursed temple and everything that rises from the graves after dark. Running, jumping and fighting like in the arcades of the 80s.
 diario: 26 dic 2026 | Empieza el proyecto. Aquí se irán viendo los dibujos y las primeras pruebas. | The project begins. Drawings and first tests will show up here.
+---
+titulo: Por qué hago esto
+titulo en: Why I do this
+parrafo: De pequeño tuve un Atari 600XL con 16 KB de memoria, y con él empecé a programar. Me encantaba, pero veía a mis amigos y a mis primos, con ordenadores más populares en España, disfrutar de juegos que en el mío no existían: Abu Simbel Profanation, Game Over, La Abadía del Crimen… | As a child I had an Atari 600XL with 16 KB of memory, and I learned to program on it. I loved it, but I watched my friends and cousins, whose computers were more popular in Spain, enjoy games that did not exist on mine: Abu Simbel Profanation, Game Over, La Abadía del Crimen…
+parrafo: Siempre me quedé con la duda: ¿era una limitación de la máquina, o de verdad se podían hacer? Pensé que lo averiguaría cuando tuviera tiempo, y luego llegaron los hijos, el trabajo y las obligaciones. La inteligencia artificial ha hecho viable lo que antes no me cabía en el tiempo libre. | I always wondered: was it a limitation of the machine, or could those games really be made? I thought I would find out when I had time, and then came children, work and obligations. Artificial intelligence has made possible what never used to fit in my spare time.
+parrafo: No busco competir con los juegos originales ni mejorarlos, sino resolver sus retos técnicos en otra máquina. Por eso me puse como objetivo que todo funcionara en un Atari 800XL sin ampliar, y lo pienso para disfrutarlo en el ordenador de verdad, conectado a su monitor de tubo, como en los 80. | I am not trying to compete with the original games or improve on them, but to solve their technical challenges on another machine. That is why I set out to make everything run on an unexpanded Atari 800XL, and I design it to be enjoyed on the real computer, connected to its CRT monitor, like in the 80s.
+parrafo: Después de tantos años, he conseguido hacer un poquito más feliz a mi yo de los 80. | After all these years, I have made my 80s self a little bit happier.

@@ -25,6 +25,8 @@ article img[src$=".jpg"]{image-rendering:auto}
 h2{font-size:clamp(1.3rem,2.6vw,1.7rem);line-height:1.25;margin:0;text-wrap:balance}
 .estado{color:var(--oro);margin:.35rem 0 0}
 .texto{margin:1rem 0 0}
+.solo{grid-template-columns:minmax(0,1fr)}
+.solo .texto{max-width:68ch}
 .botones{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.25rem 0 0}
 .botones a{color:var(--tinta);background:var(--panel);border:2px solid var(--linea);padding:.55rem .9rem;text-decoration:none}
 .botones a:first-child{background:var(--oro);border-color:var(--oro);color:#1d1408}
@@ -55,15 +57,16 @@ const lista=document.getElementById('lista');
 const el=(tipo,clase,texto)=>{const e=document.createElement(tipo);if(clase)e.className=clase;if(texto)e.textContent=texto;return e};
 const parte=v=>{return v.split('|').map(x=>x.trim())};
 function ficha(bloque){
-  const p={boton:[],diario:[],credito:[]};
+  const p={boton:[],diario:[],credito:[],parrafo:[]};
   for(const l of bloque){const i=l.indexOf(':');if(i<0)continue;const k=l.slice(0,i).trim().toLowerCase(),v=l.slice(i+1).trim();Array.isArray(p[k])?p[k].push(parte(v)):p[k]=v}
   if(!p.titulo)return;
   if(en)for(const k of['titulo','estado','texto'])p[k]=p[k+' en']||p[k];
   const a=el('article'),d=el('div');
-  if(p.imagen){const m=el('img');m.src=p.imagen;m.alt=(en?'Picture of ':'Imagen de ')+p.titulo;a.append(m)}else a.append(el('div'));
+  if(p.imagen){const m=el('img');m.src=p.imagen;m.alt=(en?'Picture of ':'Imagen de ')+p.titulo;a.append(m)}else a.className='solo';
   d.append(el('h2','',p.titulo));
   if(p.estado)d.append(el('p','estado',p.estado));
   if(p.texto)d.append(el('p','texto',p.texto));
+  for(const[t,x]of p.parrafo)d.append(el('p','texto',en&&x||t));
   if(p.boton.length){const b=el('div','botones');for(const[t,u,x]of p.boton){const e=el('a','',en&&x||t);e.href=u;if(/\.atr$/i.test(u))e.download='';b.append(e)}d.append(b)}
   if(p.diario.length){const q=el('dl');for(const[f,t,x]of p.diario)q.append(el('dt','',en?f.replace(/ene|abr|ago|dic/i,m=>({ene:'jan',abr:'apr',ago:'aug',dic:'dec'})[m.toLowerCase()]):f),el('dd','',en&&x||t));d.append(q)}
   if(p.credito.length){const q=el('ul');for(const[t,u,x]of p.credito){const i=el('li'),e=el(u?'a':'span','',en&&x||t);if(u)e.href=u;i.append(e);q.append(i)}d.append(q)}
