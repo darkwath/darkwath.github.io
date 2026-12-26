@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Los juegos de ender</title>
+<meta name="description" content="Santa Maze y otros juegos de ender.">
+<meta property="og:title" content="Los juegos de ender">
+<meta property="og:image" content="https://darkwath.github.io/imagenes/santa-maze-hd.jpg">
+<style>
+:root{--fondo:#15101f;--panel:#201830;--linea:#43345c;--tinta:#efe8f6;--suave:#b6a9c9;--oro:#f0b552}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fondo);color:var(--tinta);font:1.0625rem/1.6 ui-monospace,Menlo,Consolas,"DejaVu Sans Mono",monospace}
+header,main,footer{max-width:68rem;margin:0 auto;padding-inline:clamp(1rem,4vw,2.5rem)}
+header{padding-block:clamp(2rem,6vw,4rem) 1.5rem}
+h1{margin:0}
+h1 svg{display:block;width:min(100%,34rem);height:auto}
+header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:1.25rem}
+h1{flex:0 1 34rem;min-width:min(100%,16rem)}
+#idioma{font:inherit;color:var(--tinta);background:none;border:2px solid var(--linea);padding:.4rem .8rem;cursor:pointer}
+#idioma:hover{border-color:var(--tinta)}
+article{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,4fr);gap:clamp(1.25rem,3vw,2.5rem);padding-block:2.5rem;border-top:4px solid var(--linea);align-items:start}
+article img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:var(--panel);image-rendering:pixelated}
+article img[src$=".jpg"]{image-rendering:auto}
+h2{font-size:clamp(1.3rem,2.6vw,1.7rem);line-height:1.25;margin:0;text-wrap:balance}
+.estado{color:var(--oro);margin:.35rem 0 0}
+.texto{margin:1rem 0 0}
+.botones{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.25rem 0 0}
+.botones a{color:var(--tinta);background:var(--panel);border:2px solid var(--linea);padding:.55rem .9rem;text-decoration:none}
+.botones a:first-child{background:var(--oro);border-color:var(--oro);color:#1d1408}
+.botones a:hover{border-color:var(--tinta)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--tinta);outline-offset:3px}
+dl{margin:1.5rem 0 0;font-size:.94rem;color:var(--suave)}
+ul{list-style:none;margin:1.5rem 0 0;padding:0;font-size:.94rem}
+li{margin:0 0 .5rem}
+li a{color:var(--suave);text-underline-offset:.2em}
+li a:hover{color:var(--tinta)}
+dt{color:var(--tinta)}
+dd{margin:0 0 .75rem}
+footer{color:var(--suave);font-size:.94rem;padding-block:2rem 3rem;border-top:4px solid var(--linea)}
+@media(max-width:44rem){article{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<header>
+<h1><svg viewBox="0 0 59 16" role="img" aria-label="Los juegos de ender" shape-rendering="crispEdges"><defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="16" gradientUnits="userSpaceOnUse"><stop offset="0.0000" stop-color="#f7d774"/><stop offset="0.0625" stop-color="#f7d774"/><stop offset="0.0625" stop-color="#f0b552"/><stop offset="0.1250" stop-color="#f0b552"/><stop offset="0.1250" stop-color="#e58a45"/><stop offset="0.1875" stop-color="#e58a45"/><stop offset="0.1875" stop-color="#d65f45"/><stop offset="0.2500" stop-color="#d65f45"/><stop offset="0.2500" stop-color="#b84256"/><stop offset="0.3125" stop-color="#b84256"/><stop offset="0.3125" stop-color="#8f3a72"/><stop offset="0.3750" stop-color="#8f3a72"/><stop offset="0.3750" stop-color="#6d3f94"/><stop offset="0.4375" stop-color="#6d3f94"/><stop offset="0.5625" stop-color="#f7d774"/><stop offset="0.6250" stop-color="#f7d774"/><stop offset="0.6250" stop-color="#f0b552"/><stop offset="0.6875" stop-color="#f0b552"/><stop offset="0.6875" stop-color="#e58a45"/><stop offset="0.7500" stop-color="#e58a45"/><stop offset="0.7500" stop-color="#d65f45"/><stop offset="0.8125" stop-color="#d65f45"/><stop offset="0.8125" stop-color="#b84256"/><stop offset="0.8750" stop-color="#b84256"/><stop offset="0.8750" stop-color="#8f3a72"/><stop offset="0.9375" stop-color="#8f3a72"/><stop offset="0.9375" stop-color="#6d3f94"/><stop offset="1.0000" stop-color="#6d3f94"/></linearGradient></defs><path id="letras" fill="url(#g)" d="M0 0h1v1h-1zM0 1h1v1h-1zM0 2h1v1h-1zM0 3h1v1h-1zM0 4h1v1h-1zM0 5h1v1h-1zM0 6h1v1h-1zM1 6h1v1h-1zM2 6h1v1h-1zM3 6h1v1h-1zM4 6h1v1h-1zM7 0h1v1h-1zM8 0h1v1h-1zM9 0h1v1h-1zM6 1h1v1h-1zM10 1h1v1h-1zM6 2h1v1h-1zM10 2h1v1h-1zM6 3h1v1h-1zM10 3h1v1h-1zM6 4h1v1h-1zM10 4h1v1h-1zM6 5h1v1h-1zM10 5h1v1h-1zM7 6h1v1h-1zM8 6h1v1h-1zM9 6h1v1h-1zM13 0h1v1h-1zM14 0h1v1h-1zM15 0h1v1h-1zM16 0h1v1h-1zM12 1h1v1h-1zM12 2h1v1h-1zM13 3h1v1h-1zM14 3h1v1h-1zM15 3h1v1h-1zM16 4h1v1h-1zM16 5h1v1h-1zM12 6h1v1h-1zM13 6h1v1h-1zM14 6h1v1h-1zM15 6h1v1h-1zM26 0h1v1h-1zM27 0h1v1h-1zM28 0h1v1h-1zM27 1h1v1h-1zM27 2h1v1h-1zM27 3h1v1h-1zM27 4h1v1h-1zM24 5h1v1h-1zM27 5h1v1h-1zM25 6h1v1h-1zM26 6h1v1h-1zM30 0h1v1h-1zM34 0h1v1h-1zM30 1h1v1h-1zM34 1h1v1h-1zM30 2h1v1h-1zM34 2h1v1h-1zM30 3h1v1h-1zM34 3h1v1h-1zM30 4h1v1h-1zM34 4h1v1h-1zM30 5h1v1h-1zM34 5h1v1h-1zM31 6h1v1h-1zM32 6h1v1h-1zM33 6h1v1h-1zM36 0h1v1h-1zM37 0h1v1h-1zM38 0h1v1h-1zM39 0h1v1h-1zM40 0h1v1h-1zM36 1h1v1h-1zM36 2h1v1h-1zM36 3h1v1h-1zM37 3h1v1h-1zM38 3h1v1h-1zM39 3h1v1h-1zM36 4h1v1h-1zM36 5h1v1h-1zM36 6h1v1h-1zM37 6h1v1h-1zM38 6h1v1h-1zM39 6h1v1h-1zM40 6h1v1h-1zM43 0h1v1h-1zM44 0h1v1h-1zM45 0h1v1h-1zM42 1h1v1h-1zM46 1h1v1h-1zM42 2h1v1h-1zM42 3h1v1h-1zM44 3h1v1h-1zM45 3h1v1h-1zM46 3h1v1h-1zM42 4h1v1h-1zM46 4h1v1h-1zM42 5h1v1h-1zM46 5h1v1h-1zM43 6h1v1h-1zM44 6h1v1h-1zM45 6h1v1h-1zM46 6h1v1h-1zM49 0h1v1h-1zM50 0h1v1h-1zM51 0h1v1h-1zM48 1h1v1h-1zM52 1h1v1h-1zM48 2h1v1h-1zM52 2h1v1h-1zM48 3h1v1h-1zM52 3h1v1h-1zM48 4h1v1h-1zM52 4h1v1h-1zM48 5h1v1h-1zM52 5h1v1h-1zM49 6h1v1h-1zM50 6h1v1h-1zM51 6h1v1h-1zM55 0h1v1h-1zM56 0h1v1h-1zM57 0h1v1h-1zM58 0h1v1h-1zM54 1h1v1h-1zM54 2h1v1h-1zM55 3h1v1h-1zM56 3h1v1h-1zM57 3h1v1h-1zM58 4h1v1h-1zM58 5h1v1h-1zM54 6h1v1h-1zM55 6h1v1h-1zM56 6h1v1h-1zM57 6h1v1h-1zM0 9h1v1h-1zM1 9h1v1h-1zM2 9h1v1h-1zM3 9h1v1h-1zM0 10h1v1h-1zM4 10h1v1h-1zM0 11h1v1h-1zM4 11h1v1h-1zM0 12h1v1h-1zM4 12h1v1h-1zM0 13h1v1h-1zM4 13h1v1h-1zM0 14h1v1h-1zM4 14h1v1h-1zM0 15h1v1h-1zM1 15h1v1h-1zM2 15h1v1h-1zM3 15h1v1h-1zM6 9h1v1h-1zM7 9h1v1h-1zM8 9h1v1h-1zM9 9h1v1h-1zM10 9h1v1h-1zM6 10h1v1h-1zM6 11h1v1h-1zM6 12h1v1h-1zM7 12h1v1h-1zM8 12h1v1h-1zM9 12h1v1h-1zM6 13h1v1h-1zM6 14h1v1h-1zM6 15h1v1h-1zM7 15h1v1h-1zM8 15h1v1h-1zM9 15h1v1h-1zM10 15h1v1h-1zM18 9h1v1h-1zM19 9h1v1h-1zM20 9h1v1h-1zM21 9h1v1h-1zM22 9h1v1h-1zM18 10h1v1h-1zM18 11h1v1h-1zM18 12h1v1h-1zM19 12h1v1h-1zM20 12h1v1h-1zM21 12h1v1h-1zM18 13h1v1h-1zM18 14h1v1h-1zM18 15h1v1h-1zM19 15h1v1h-1zM20 15h1v1h-1zM21 15h1v1h-1zM22 15h1v1h-1zM24 9h1v1h-1zM28 9h1v1h-1zM24 10h1v1h-1zM25 10h1v1h-1zM28 10h1v1h-1zM24 11h1v1h-1zM26 11h1v1h-1zM28 11h1v1h-1zM24 12h1v1h-1zM27 12h1v1h-1zM28 12h1v1h-1zM24 13h1v1h-1zM28 13h1v1h-1zM24 14h1v1h-1zM28 14h1v1h-1zM24 15h1v1h-1zM28 15h1v1h-1zM30 9h1v1h-1zM31 9h1v1h-1zM32 9h1v1h-1zM33 9h1v1h-1zM30 10h1v1h-1zM34 10h1v1h-1zM30 11h1v1h-1zM34 11h1v1h-1zM30 12h1v1h-1zM34 12h1v1h-1zM30 13h1v1h-1zM34 13h1v1h-1zM30 14h1v1h-1zM34 14h1v1h-1zM30 15h1v1h-1zM31 15h1v1h-1zM32 15h1v1h-1zM33 15h1v1h-1zM36 9h1v1h-1zM37 9h1v1h-1zM38 9h1v1h-1zM39 9h1v1h-1zM40 9h1v1h-1zM36 10h1v1h-1zM36 11h1v1h-1zM36 12h1v1h-1zM37 12h1v1h-1zM38 12h1v1h-1zM39 12h1v1h-1zM36 13h1v1h-1zM36 14h1v1h-1zM36 15h1v1h-1zM37 15h1v1h-1zM38 15h1v1h-1zM39 15h1v1h-1zM40 15h1v1h-1zM42 9h1v1h-1zM43 9h1v1h-1zM44 9h1v1h-1zM45 9h1v1h-1zM42 10h1v1h-1zM46 10h1v1h-1zM42 11h1v1h-1zM46 11h1v1h-1zM42 12h1v1h-1zM43 12h1v1h-1zM44 12h1v1h-1zM45 12h1v1h-1zM42 13h1v1h-1zM44 13h1v1h-1zM42 14h1v1h-1zM45 14h1v1h-1zM42 15h1v1h-1zM46 15h1v1h-1z"/></svg></h1>
+<button id="idioma" type="button"></button>
+</header>
+<main id="lista"><noscript><p>Esta página necesita JavaScript para mostrar los juegos.</p></noscript></main>
+<footer>© 2026 ender</footer>
+<script>
+// La lista sale de proyectos.txt: para anadir algo no hace falta tocar este archivo
+const EN='M1 0h1v1h-1zM2 0h1v1h-1zM3 0h1v1h-1zM0 1h1v1h-1zM4 1h1v1h-1zM0 2h1v1h-1zM0 3h1v1h-1zM2 3h1v1h-1zM3 3h1v1h-1zM4 3h1v1h-1zM0 4h1v1h-1zM4 4h1v1h-1zM0 5h1v1h-1zM4 5h1v1h-1zM1 6h1v1h-1zM2 6h1v1h-1zM3 6h1v1h-1zM4 6h1v1h-1zM7 0h1v1h-1zM8 0h1v1h-1zM9 0h1v1h-1zM6 1h1v1h-1zM10 1h1v1h-1zM6 2h1v1h-1zM10 2h1v1h-1zM6 3h1v1h-1zM7 3h1v1h-1zM8 3h1v1h-1zM9 3h1v1h-1zM10 3h1v1h-1zM6 4h1v1h-1zM10 4h1v1h-1zM6 5h1v1h-1zM10 5h1v1h-1zM6 6h1v1h-1zM10 6h1v1h-1zM12 0h1v1h-1zM16 0h1v1h-1zM12 1h1v1h-1zM13 1h1v1h-1zM15 1h1v1h-1zM16 1h1v1h-1zM12 2h1v1h-1zM14 2h1v1h-1zM16 2h1v1h-1zM12 3h1v1h-1zM14 3h1v1h-1zM16 3h1v1h-1zM12 4h1v1h-1zM16 4h1v1h-1zM12 5h1v1h-1zM16 5h1v1h-1zM12 6h1v1h-1zM16 6h1v1h-1zM18 0h1v1h-1zM19 0h1v1h-1zM20 0h1v1h-1zM21 0h1v1h-1zM22 0h1v1h-1zM18 1h1v1h-1zM18 2h1v1h-1zM18 3h1v1h-1zM19 3h1v1h-1zM20 3h1v1h-1zM21 3h1v1h-1zM18 4h1v1h-1zM18 5h1v1h-1zM18 6h1v1h-1zM19 6h1v1h-1zM20 6h1v1h-1zM21 6h1v1h-1zM22 6h1v1h-1zM25 0h1v1h-1zM26 0h1v1h-1zM27 0h1v1h-1zM28 0h1v1h-1zM24 1h1v1h-1zM24 2h1v1h-1zM25 3h1v1h-1zM26 3h1v1h-1zM27 3h1v1h-1zM28 4h1v1h-1zM28 5h1v1h-1zM24 6h1v1h-1zM25 6h1v1h-1zM26 6h1v1h-1zM27 6h1v1h-1zM0 9h1v1h-1zM1 9h1v1h-1zM2 9h1v1h-1zM3 9h1v1h-1zM0 10h1v1h-1zM4 10h1v1h-1zM0 11h1v1h-1zM4 11h1v1h-1zM0 12h1v1h-1zM1 12h1v1h-1zM2 12h1v1h-1zM3 12h1v1h-1zM0 13h1v1h-1zM4 13h1v1h-1zM0 14h1v1h-1zM4 14h1v1h-1zM0 15h1v1h-1zM1 15h1v1h-1zM2 15h1v1h-1zM3 15h1v1h-1zM6 9h1v1h-1zM10 9h1v1h-1zM6 10h1v1h-1zM10 10h1v1h-1zM7 11h1v1h-1zM9 11h1v1h-1zM8 12h1v1h-1zM8 13h1v1h-1zM8 14h1v1h-1zM8 15h1v1h-1zM18 9h1v1h-1zM19 9h1v1h-1zM20 9h1v1h-1zM21 9h1v1h-1zM22 9h1v1h-1zM18 10h1v1h-1zM18 11h1v1h-1zM18 12h1v1h-1zM19 12h1v1h-1zM20 12h1v1h-1zM21 12h1v1h-1zM18 13h1v1h-1zM18 14h1v1h-1zM18 15h1v1h-1zM19 15h1v1h-1zM20 15h1v1h-1zM21 15h1v1h-1zM22 15h1v1h-1zM24 9h1v1h-1zM28 9h1v1h-1zM24 10h1v1h-1zM25 10h1v1h-1zM28 10h1v1h-1zM24 11h1v1h-1zM26 11h1v1h-1zM28 11h1v1h-1zM24 12h1v1h-1zM27 12h1v1h-1zM28 12h1v1h-1zM24 13h1v1h-1zM28 13h1v1h-1zM24 14h1v1h-1zM28 14h1v1h-1zM24 15h1v1h-1zM28 15h1v1h-1zM30 9h1v1h-1zM31 9h1v1h-1zM32 9h1v1h-1zM33 9h1v1h-1zM30 10h1v1h-1zM34 10h1v1h-1zM30 11h1v1h-1zM34 11h1v1h-1zM30 12h1v1h-1zM34 12h1v1h-1zM30 13h1v1h-1zM34 13h1v1h-1zM30 14h1v1h-1zM34 14h1v1h-1zM30 15h1v1h-1zM31 15h1v1h-1zM32 15h1v1h-1zM33 15h1v1h-1zM36 9h1v1h-1zM37 9h1v1h-1zM38 9h1v1h-1zM39 9h1v1h-1zM40 9h1v1h-1zM36 10h1v1h-1zM36 11h1v1h-1zM36 12h1v1h-1zM37 12h1v1h-1zM38 12h1v1h-1zM39 12h1v1h-1zM36 13h1v1h-1zM36 14h1v1h-1zM36 15h1v1h-1zM37 15h1v1h-1zM38 15h1v1h-1zM39 15h1v1h-1zM40 15h1v1h-1zM42 9h1v1h-1zM43 9h1v1h-1zM44 9h1v1h-1zM45 9h1v1h-1zM42 10h1v1h-1zM46 10h1v1h-1zM42 11h1v1h-1zM46 11h1v1h-1zM42 12h1v1h-1zM43 12h1v1h-1zM44 12h1v1h-1zM45 12h1v1h-1zM42 13h1v1h-1zM44 13h1v1h-1zM42 14h1v1h-1zM45 14h1v1h-1zM42 15h1v1h-1zM46 15h1v1h-1z';
+const lista=document.getElementById('lista');
+const el=(tipo,clase,texto)=>{const e=document.createElement(tipo);if(clase)e.className=clase;if(texto)e.textContent=texto;return e};
+const parte=v=>{return v.split('|').map(x=>x.trim())};
+function ficha(bloque){
+  const p={boton:[],diario:[],credito:[]};
+  for(const l of bloque){const i=l.indexOf(':');if(i<0)continue;const k=l.slice(0,i).trim().toLowerCase(),v=l.slice(i+1).trim();Array.isArray(p[k])?p[k].push(parte(v)):p[k]=v}
+  if(!p.titulo)return;
+  if(en)for(const k of['titulo','estado','texto'])p[k]=p[k+' en']||p[k];
+  const a=el('article'),d=el('div');
+  if(p.imagen){const m=el('img');m.src=p.imagen;m.alt=(en?'Picture of ':'Imagen de ')+p.titulo;a.append(m)}else a.append(el('div'));
+  d.append(el('h2','',p.titulo));
+  if(p.estado)d.append(el('p','estado',p.estado));
+  if(p.texto)d.append(el('p','texto',p.texto));
+  if(p.boton.length){const b=el('div','botones');for(const[t,u,x]of p.boton){const e=el('a','',en&&x||t);e.href=u;if(/\.atr$/i.test(u))e.download='';b.append(e)}d.append(b)}
+  if(p.diario.length){const q=el('dl');for(const[f,t,x]of p.diario)q.append(el('dt','',en?f.replace(/ene|abr|ago|dic/i,m=>({ene:'jan',abr:'apr',ago:'aug',dic:'dec'})[m.toLowerCase()]):f),el('dd','',en&&x||t));d.append(q)}
+  if(p.credito.length){const q=el('ul');for(const[t,u,x]of p.credito){const i=el('li'),e=el(u?'a':'span','',en&&x||t);if(u)e.href=u;i.append(e);q.append(i)}d.append(q)}
+  a.append(d);lista.append(a);
+}
+// Idioma: el que se eligio la ultima vez o, si no, el del navegador
+const boton=document.getElementById('idioma'),letras=document.getElementById('letras'),ES=letras.getAttribute('d');
+let en,texto='';
+try{en=localStorage.getItem('idioma')}catch(e){}
+en=en?en==='en':!/^(es|ca|gl|eu)/i.test(navigator.language||'es');
+function pinta(){
+  const t=en?'Games by ender':'Los juegos de ender';
+  document.documentElement.lang=en?'en':'es';document.title=t;letras.setAttribute('d',en?EN:ES);letras.closest('svg').setAttribute('aria-label',t);
+  boton.textContent=en?'Español':'English';boton.lang=en?'es':'en';
+  lista.replaceChildren();let b=[];
+  for(const l of texto.split(/\r?\n/)){if(l.startsWith('#'))continue;if(l.trim()==='---'){ficha(b);b=[]}else b.push(l)}ficha(b);
+}
+boton.onclick=()=>{en=!en;try{localStorage.setItem('idioma',en?'en':'es')}catch(e){}pinta()};
+pinta();
+fetch('proyectos.txt',{cache:'no-cache'}).then(r=>{if(!r.ok)throw r.status;return r.text()}).then(t=>{texto=t;pinta()})
+  .catch(()=>lista.append(el('p','',en?'The list could not be loaded. Try reloading the page.':'No se ha podido cargar la lista. Prueba a recargar la página.')));
+</script>
+</body>
+</html>

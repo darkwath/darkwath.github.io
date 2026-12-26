@@ -1,0 +1,51 @@
+# Aqui esta todo lo que sale en la pagina. Un proyecto por bloque, separados por ---
+# titulo, estado, imagen y texto van una vez. Los demas se pueden repetir:
+#   boton: lo que pone | direccion o archivo | lo que pone en ingles
+#   diario: fecha | lo que ha pasado | lo mismo en ingles          (el mas nuevo, arriba)
+#   credito: de quien es | enlace | en ingles
+# El ingles es opcional: "titulo en", "estado en", "texto en". Si falta, sale en espanol.
+# Las lineas que empiezan por # no salen.
+
+titulo: Beyond the Temple of Sorrow
+estado: Fantasía oscura, en preparación
+estado en: Dark fantasy, in the works
+imagen: imagenes/fantasia.png
+texto: Un caballero, un templo maldito y todo lo que se levanta de las tumbas al caer la noche. Acción y saltos como en las recreativas de los 80.
+texto en: A knight, a cursed temple and everything that rises from the graves after dark. Running, jumping and fighting like in the arcades of the 80s.
+diario: 26 dic 2026 | Empieza el proyecto. Aquí se irán viendo los dibujos y las primeras pruebas. | The project begins. Drawings and first tests will show up here.
+---
+titulo: Santa Maze HD
+estado: Para jugar ya
+estado en: Ready to play
+imagen: imagenes/santa-maze-hd.jpg
+texto: Krampus ha robado la Navidad. Recoge los regalos del laberinto y repártelos saltando de tejado en tejado. Para uno o dos jugadores, en ordenador, móvil o tablet.
+texto en: Krampus has stolen Christmas. Collect the presents in the maze and deliver them by jumping from roof to roof. For one or two players, on computer, phone or tablet.
+boton: Jugar | https://darkwath.github.io/santa-maze/ | Play
+---
+titulo: Santa Maze para Atari 800XL
+titulo en: Santa Maze for the Atari 800XL
+estado: Versión 5
+estado en: Version 5
+imagen: imagenes/santa-maze-atari.png
+texto: El mismo juego en un ordenador de 8 bits, escrito en ensamblador. Elige a Papá Noel, Melchor, Gaspar o Baltasar. El disco ATR es para un Atari PAL o un emulador.
+texto en: The same game on an 8-bit computer, written in assembly language. Play as Santa or one of the Three Wise Men. The ATR disk is for a PAL Atari or an emulator; the game itself is in Spanish.
+boton: Descargar el disco | descargas/santamaze5.atr | Download the disk
+boton: Vídeo a color | videos/SantaMaze-v5-color.mp4 | Colour video
+boton: Vídeo en alta resolución | videos/SantaMaze-v5-alta-resolucion.mp4 | High-resolution video
+diario: 26 dic 2026 | Versión 5: los Reyes Magos, con camello y sus villancicos. | Version 5: the Three Wise Men, with their camel and carols.
+---
+titulo: l'Abbaye des Morts para Atari 800XL
+titulo en: l'Abbaye des Morts for the Atari 800XL
+estado: Versión de un juego de Locomalito
+estado en: A port of a game by Locomalito
+imagen: imagenes/abbaye-atari.png
+texto: El cátaro Jean Raymond huye de los cruzados y se refugia en una abadía maldita. El juego completo, con sus 24 salas y sus jefes, en un Atari de 64 KB. Los discos ATR son para un Atari PAL o un emulador.
+texto en: Jean Raymond, a Cathar on the run from the crusaders, hides in a cursed abbey. The whole game, with its 24 rooms and bosses, on a 64 KB Atari. The ATR disks are for a PAL Atari or an emulator.
+boton: Disco en español | descargas/abbaye.atr | Disk in Spanish
+boton: Disco en inglés | descargas/abbaye-en.atr | Disk in English
+boton: Código fuente | descargas/abbaye-atari-fuentes.zip | Source code
+credito: Juego original de Locomalito y música de Gryzor87, con licencia CC BY 4.0 | https://locomalito.com/games/abbaye-des-morts | Original game by Locomalito and music by Gryzor87, licensed under CC BY 4.0
+credito: Gráficos (CC BY 3.0) y código de referencia (GPL 3) de la versión de Nevat | https://github.com/nevat/abbayedesmorts-gpl | Graphics (CC BY 3.0) and reference code (GPL 3) from the version by Nevat
+credito: Adaptado al Atari por ender: gráficos, colores, música y física. El código de esta versión es GPL 3 | https://www.gnu.org/licenses/gpl-3.0.html | Adapted to the Atari by ender: graphics, colours, music and physics. The code of this version is GPL 3
+credito: Licencia CC BY 4.0 | https://creativecommons.org/licenses/by/4.0/deed.es | CC BY 4.0 licence
+credito: Licencia CC BY 3.0 | https://creativecommons.org/licenses/by/3.0/deed.es | CC BY 3.0 licence
