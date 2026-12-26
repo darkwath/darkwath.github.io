@@ -19,12 +19,13 @@ titulo en: Santa Maze for the Atari 800XL
 estado: Versión 5
 estado en: Version 5
 imagen: imagenes/santa-maze-atari.png
-texto: El mismo juego en un ordenador de 8 bits, escrito en ensamblador. Elige a Papá Noel, Melchor, Gaspar o Baltasar. El disco ATR es para un Atari PAL o un emulador.
-texto en: The same game on an 8-bit computer, written in assembly language. Play as Santa or one of the Three Wise Men. The ATR disk is for a PAL Atari or an emulator; the game itself is in Spanish.
-boton: Descargar el disco | descargas/santamaze5.atr | Download the disk
+texto: El mismo juego en un ordenador de 8 bits, escrito en ensamblador. Elige a Papá Noel, Melchor, Gaspar o Baltasar. Los discos ATR son para un Atari PAL o un emulador.
+texto en: The same game on an 8-bit computer, written in assembly language. Play as Santa or one of the Three Wise Men. The ATR disks are for a PAL Atari or an emulator.
+boton: Disco en español | descargas/santamaze5.atr | Disk in Spanish
+boton: Disco en inglés | descargas/santamaze5-en.atr | Disk in English
 boton: Vídeo a color | videos/SantaMaze-v5-color.mp4 | Colour video
 boton: Vídeo en alta resolución | videos/SantaMaze-v5-alta-resolucion.mp4 | High-resolution video
-diario: 26 dic 2026 | Versión 5: los Reyes Magos, con camello y sus villancicos. | Version 5: the Three Wise Men, with their camel and carols.
+diario: 26 dic 2026 | Versión 5: los Reyes Magos, con camello y sus villancicos, y el juego también en inglés. | Version 5: the Three Wise Men, with their camel and carols, and the game in English too.
 ---
 titulo: l'Abbaye des Morts para Atari 800XL
 titulo en: l'Abbaye des Morts for the Atari 800XL
