@@ -37,8 +37,9 @@ texto en: Jean Raymond, a Cathar on the run from the crusaders, hides in a curse
 boton: Disco en español | descargas/abbaye.atr | Disk in Spanish
 boton: Disco en inglés | descargas/abbaye-en.atr | Disk in English
 boton: Código fuente | descargas/abbaye-atari-fuentes.zip | Source code
-credito: Juego original de Locomalito y música de Gryzor87, con licencia CC BY 4.0 | https://locomalito.com/games/abbaye-des-morts | Original game by Locomalito and music by Gryzor87, licensed under CC BY 4.0
+credito: Juego original de Locomalito y música del juego de Gryzor87, con licencia CC BY 4.0 | https://locomalito.com/games/abbaye-des-morts | Original game by Locomalito and in-game music by Gryzor87, licensed under CC BY 4.0
 credito: Gráficos (CC BY 3.0) y código de referencia (GPL 3) de la versión de Nevat | https://github.com/nevat/abbayedesmorts-gpl | Graphics (CC BY 3.0) and reference code (GPL 3) from the version by Nevat
+credito: Música de la pantalla de créditos: ender, hecha para esta versión | | Credits screen music: ender, made for this version
 credito: Adaptado al Atari por ender: gráficos, colores, música y física. El código de esta versión es GPL 3 | https://www.gnu.org/licenses/gpl-3.0.html | Adapted to the Atari by ender: graphics, colours, music and physics. The code of this version is GPL 3
 credito: Licencia CC BY 4.0 | https://creativecommons.org/licenses/by/4.0/deed.es | CC BY 4.0 licence
 credito: Licencia CC BY 3.0 | https://creativecommons.org/licenses/by/3.0/deed.es | CC BY 3.0 licence
