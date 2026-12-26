@@ -13,6 +13,8 @@ imagen: imagenes/santa-maze-hd.jpg
 texto: Krampus ha robado la Navidad. Recoge los regalos del laberinto y repártelos saltando de tejado en tejado. Para uno o dos jugadores, en ordenador, móvil o tablet.
 texto en: Krampus has stolen Christmas. Collect the presents in the maze and deliver them by jumping from roof to roof. For one or two players, on computer, phone or tablet.
 boton: Jugar | https://darkwath.github.io/santa-maze/ | Play
+credito: © 2026 ender. Puedes copiarlo y compartirlo gratis, sin venderlo ni modificarlo (CC BY-NC-ND 4.0) | https://creativecommons.org/licenses/by-nc-nd/4.0/deed.es | © 2026 ender. Free to copy and share, but not to sell or modify (CC BY-NC-ND 4.0)
+credito: Hecho con Godot Engine, que tiene su propia licencia | https://godotengine.org/license/ | Made with Godot Engine, which has its own licence
 ---
 titulo: Santa Maze para Atari 800XL
 titulo en: Santa Maze for the Atari 800XL
@@ -26,6 +28,7 @@ boton: Disco en inglés | descargas/santamaze5-en.atr | Disk in English
 boton: Vídeo a color | videos/SantaMaze-v5-color.mp4 | Colour video
 boton: Vídeo en alta resolución | videos/SantaMaze-v5-alta-resolucion.mp4 | High-resolution video
 diario: 26 dic 2026 | Versión 5: los Reyes Magos, con camello y sus villancicos, y el juego también en inglés. | Version 5: the Three Wise Men, with their camel and carols, and the game in English too.
+credito: © 2026 ender. Puedes copiarlo y compartirlo gratis, sin venderlo ni modificarlo (CC BY-NC-ND 4.0) | https://creativecommons.org/licenses/by-nc-nd/4.0/deed.es | © 2026 ender. Free to copy and share, but not to sell or modify (CC BY-NC-ND 4.0)
 ---
 titulo: l'Abbaye des Morts para Atari 800XL
 titulo en: l'Abbaye des Morts for the Atari 800XL
