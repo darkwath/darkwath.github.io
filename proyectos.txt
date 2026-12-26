@@ -6,14 +6,6 @@
 # El ingles es opcional: "titulo en", "estado en", "texto en". Si falta, sale en espanol.
 # Las lineas que empiezan por # no salen.
 
-titulo: Beyond the Temple of Sorrow
-estado: Fantasía oscura, en preparación
-estado en: Dark fantasy, in the works
-imagen: imagenes/fantasia.png
-texto: Un caballero, un templo maldito y todo lo que se levanta de las tumbas al caer la noche. Acción y saltos como en las recreativas de los 80.
-texto en: A knight, a cursed temple and everything that rises from the graves after dark. Running, jumping and fighting like in the arcades of the 80s.
-diario: 26 dic 2026 | Empieza el proyecto. Aquí se irán viendo los dibujos y las primeras pruebas. | The project begins. Drawings and first tests will show up here.
----
 titulo: Santa Maze HD
 estado: Para jugar ya
 estado en: Ready to play
@@ -49,3 +41,11 @@ credito: Gráficos (CC BY 3.0) y código de referencia (GPL 3) de la versión de
 credito: Adaptado al Atari por ender: gráficos, colores, música y física. El código de esta versión es GPL 3 | https://www.gnu.org/licenses/gpl-3.0.html | Adapted to the Atari by ender: graphics, colours, music and physics. The code of this version is GPL 3
 credito: Licencia CC BY 4.0 | https://creativecommons.org/licenses/by/4.0/deed.es | CC BY 4.0 licence
 credito: Licencia CC BY 3.0 | https://creativecommons.org/licenses/by/3.0/deed.es | CC BY 3.0 licence
+---
+titulo: Beyond the Temple of Sorrow
+estado: Fantasía oscura, en preparación
+estado en: Dark fantasy, in the works
+imagen: imagenes/fantasia.png
+texto: Un caballero, un templo maldito y todo lo que se levanta de las tumbas al caer la noche. Acción y saltos como en las recreativas de los 80.
+texto en: A knight, a cursed temple and everything that rises from the graves after dark. Running, jumping and fighting like in the arcades of the 80s.
+diario: 26 dic 2026 | Empieza el proyecto. Aquí se irán viendo los dibujos y las primeras pruebas. | The project begins. Drawings and first tests will show up here.
