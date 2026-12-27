@@ -49,7 +49,7 @@ footer{color:var(--suave);font-size:.94rem;padding-block:2rem 3rem;border-top:4p
 <button id="idioma" type="button"></button>
 </header>
 <main id="lista"><noscript><p>Esta página necesita JavaScript para mostrar los juegos.</p></noscript></main>
-<footer>© 2026 ender<br><span id="aviso"></span></footer>
+<footer>© 2026 ender</footer>
 <script>
 // Visitas y descargas, en endergames.goatcounter.com: sin cookies, y solo en la pagina publicada.
 // Para no contar las propias: abrir una vez darkwath.github.io/#no-contarme en cada navegador (otra vez, para volver a contar)
@@ -100,7 +100,6 @@ function pinta(){
   const t=en?'Games by ender':'Los juegos de ender';
   document.documentElement.lang=en?'en':'es';document.title=t;letras.setAttribute('d',en?EN:ES);letras.closest('svg').setAttribute('aria-label',t);
   boton.textContent=en?'Español':'English';boton.lang=en?'es':'en';
-  document.getElementById('aviso').textContent=en?'Visits and downloads are counted with GoatCounter, without cookies and without identifying anyone.':'Se cuentan las visitas y las descargas con GoatCounter, sin cookies y sin identificar a nadie.';
   lista.replaceChildren();let b=[];
   for(const l of texto.split(/\r?\n/)){if(l.startsWith('#'))continue;if(l.trim()==='---'){ficha(b);b=[]}else b.push(l)}ficha(b);
 }
