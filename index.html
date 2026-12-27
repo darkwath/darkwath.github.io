@@ -85,7 +85,7 @@ function ficha(bloque){
   if(p.texto)d.append(el('p','texto',p.texto));
   for(const[t,x]of p.parrafo)d.append(el('p','texto',en&&x||t));
   if(p.boton.length){const b=el('div','botones');for(const[t,u,x]of p.boton){const e=el('a','',en&&x||t);e.href=u;if(/\.atr$/i.test(u))e.download='';
-    const f=(u.match(/^(?:descargas|videos)\/(.+)$/)||[])[1],v=/^https:\/\/(youtu\.be|www\.youtube\.com)\//.test(u);if(f||v)e.addEventListener('click',()=>cuenta(f||'video: '+nombre,nombre,true));
+    const f=(u.match(/^(?:descargas|videos)\/(.+)$/)||[])[1],v=/^https:\/\/(youtu\.be|www\.youtube\.com)\//.test(u);const g=/^\/(?!santa-maze\/)[^\/]+\/$/.test(u);if(f||v||g)e.addEventListener('click',()=>cuenta(f||(v?'video: ':'jugar: ')+nombre,nombre,true));
     b.append(e)}d.append(b)}
   if(p.diario.length){const q=el('dl');for(const[f,t,x]of p.diario)q.append(el('dt','',en?f.replace(/ene|abr|ago|dic/i,m=>({ene:'jan',abr:'apr',ago:'aug',dic:'dec'})[m.toLowerCase()]):f),el('dd','',en&&x||t));d.append(q)}
   if(p.credito.length){const q=el('ul');for(const[t,u,x]of p.credito){const i=el('li'),e=el(u?'a':'span','',en&&x||t);if(u)e.href=u;i.append(e);q.append(i)}d.append(q)}

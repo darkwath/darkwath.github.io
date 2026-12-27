@@ -49,6 +49,23 @@ credito: Adaptado al Atari por ender: gráficos, colores, música y física. El 
 credito: Licencia CC BY 4.0 | https://creativecommons.org/licenses/by/4.0/deed.es | CC BY 4.0 licence
 credito: Licencia CC BY 3.0 | https://creativecommons.org/licenses/by/3.0/deed.es | CC BY 3.0 licence
 ---
+titulo: Beyond the Temple of Sorrow
+estado: Fantasía oscura, en desarrollo; ya se puede jugar
+estado en: Dark fantasy, in development; already playable
+imagen: imagenes/temple-of-sorrow.jpg
+texto: Tristán volvía a casa de madrugada y el suelo se abrió bajo sus pies. Ahora lleva la armadura de otro, en un mundo de criptas, cementerios y pesadillas. Espada, cuchillos y hechizos, con el espíritu de las recreativas de los 80. Es una versión de prueba y seguirá cambiando.
+texto en: Tristán was walking home before dawn when the ground opened beneath him. Now he wears another man's armour in a world of crypts, graveyards and nightmares. Sword, knives and spells, in the spirit of 80s arcades. This is a test version and it will keep changing.
+boton: Jugar a la versión de prueba | /temple-of-sorrow/ | Play the test version
+---
+titulo: Goodbye Charlie
+estado: Terror en 3D, en desarrollo; ya se puede jugar
+estado en: 3D horror, in development; already playable
+imagen: imagenes/goodbye-charlie.jpg
+texto: Es de noche, llueve y para volver a casa hay que cruzar un cementerio a oscuras. Solo un relámpago deja ver las tumbas, y cada vistazo cuesta puntos. Es una reimaginación total, hecha desde cero, de una idea de 1983. Es una versión de prueba y seguirá cambiando.
+texto en: It is a rainy night, and the only way home is across a graveyard in the dark. Only a flash of lightning shows you the graves, and every glimpse costs you points. A complete reimagining, built from scratch, of an idea from 1983. This is a test version and it will keep changing.
+boton: Jugar a la versión de prueba | /goodbye-charlie/ | Play the test version
+credito: La idea de partida es de «Goodbye Charlie», un juego en BASIC de Norman Overpeck publicado en la revista COMPUTE! en noviembre de 1983 | | The starting idea comes from "Goodbye Charlie", a BASIC game by Norman Overpeck, published in COMPUTE! magazine in November 1983
+---
 titulo: Abu Simbel Profanation en un Atari 800XL
 titulo en: Abu Simbel Profanation on an Atari 800XL
 estado: Versión de un juego de Dinamic, solo en vídeo
@@ -68,14 +85,6 @@ texto: La recreativa de patadas y puñetazos, planta a planta y con un jefe al f
 texto en: The arcade game of kicks and punches, floor by floor with a boss at the end of each one, on a 64 KB Atari with no memory expansion.
 boton: Ver el vídeo | https://youtu.be/BiazyEeqloY | Watch the video
 credito: Juego original de Irem (1984). Versión no oficial, sin relación con los titulares de los derechos | | Original game by Irem (1984). Unofficial version, not related to the rights holders
----
-titulo: Beyond the Temple of Sorrow
-estado: Fantasía oscura, en preparación
-estado en: Dark fantasy, in the works
-imagen: imagenes/fantasia.png
-texto: Un caballero, un templo maldito y todo lo que se levanta de las tumbas al caer la noche. Acción y saltos como en las recreativas de los 80.
-texto en: A knight, a cursed temple and everything that rises from the graves after dark. Running, jumping and fighting like in the arcades of the 80s.
-diario: 26 dic 2026 | Empieza el proyecto. Aquí se irán viendo los dibujos y las primeras pruebas. | The project begins. Drawings and first tests will show up here.
 ---
 titulo: Por qué hago esto
 titulo en: Why I do this
